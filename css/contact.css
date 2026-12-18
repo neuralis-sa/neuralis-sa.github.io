@@ -148,3 +148,11 @@
 .custom-form2 .h-captcha {
   border: 1px solid #ddd;
 }
+
+/* Carte OpenStreetMap en mode sombre */
+#map-single {
+  background: #222;
+}
+#map-single .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.95) contrast(0.9) grayscale(0.6);
+}

@@ -375,7 +375,7 @@ function initNastik() {
       popupTextit = $("#map-single").data("popuptext"),
       map = L.map("map-single").setView(latlog, 15);
     L.tileLayer(
-      "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+      "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
       {
         attribution:
           '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
